@@ -28,4 +28,4 @@ IIT Hyderabad (B.Tech CSE) · ICCV'23 workshop paper (MOSAIC) · ex-Oppo R&D
 
 **Tech:** Python · PyTorch · FastAPI · vLLM · LangChain · Neo4j · OpenSearch · Docker
 
-📫 [LinkedIn](https://www.linkedin.com/in/prabhath-chellingi) · [Portfolio](https://prabhath003.github.io)
+📫 [LinkedIn](https://www.linkedin.com/in/prabhath-chellingi) · [Portfolio](https://prabhath003.github.io) · [Instagram](https://www.instagram.com/ai.byprabhath/) · [X](https://x.com/prabha003ch)
